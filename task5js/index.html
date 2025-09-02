@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Student Registration</h2>
+  
+  <form id="studentForm">
+    <!-- Name -->
+    <label for="fname">Name:</label>
+    <input type="text" id="fname" maxlength="12" placeholder="Enter 12 letters" required>
+    <br><br>
+
+    <!-- Age -->
+    <label for="age">Age:</label>
+    <input type="text" id="age" maxlength="2" placeholder="18 - 60" required>
+    <br><br>
+
+    <!-- Courses -->
+    <fieldset>
+    
+      <legend>Programming Languages</legend>
+      <label><input type="checkbox" value="C++"> C++</label>
+      <label><input type="checkbox" value="CSS"> CSS</label>
+      <label><input type="checkbox" value="JavaScript"> JavaScript</label>
+      <label><input type="checkbox" value="Python"> Python</label>
+    </fieldset>
+    <br>
+
+    <!-- Buttons -->
+    <button type="button" onclick="addStudent()">Add Student</button>
+    <button type="button" onclick="deleteLast()">Delete Last</button>
+    <button type="button" onclick="deleteAll()">Delete All</button>
+  </form>
+
+  <!--Table -->
+  <div id="table-container">
+    <table id="studentTable" border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Courses</th>
+          <th>Delete Row</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
